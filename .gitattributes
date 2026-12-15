@@ -1,0 +1,2 @@
+# Saltos de línea LF en el repositorio y en la copia de trabajo (la CI corre en Linux)
+* text=auto eol=lf
