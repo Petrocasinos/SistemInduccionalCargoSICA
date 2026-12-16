@@ -41,7 +41,9 @@ Lo mismo que ejecuta la integración continua (`.github/workflows/ci.yml`) en ca
 ## Forma de trabajo
 
 - Cada cambio nace de una **tarjeta** (issue con la plantilla «Tarjeta de cambio (AIDLC)») que debe cumplir **Ready** antes de construir.
-- Ramas cortas `feature/<issue>-<slug>`; integración a `main` solo por pull request, con revisión de una persona distinta del autor y CI en verde.
+- Ramas de ambiente: `dev` → `qa` → `prod`.
+- Ramas cortas `feature/<issue>-<slug>` creadas desde `dev`; integración a `dev` solo por pull request, con revisión de una persona distinta del autor y CI en verde.
+- Promoción `dev` → `qa` y `qa` → `prod` por pull request; a `prod` solo entra lo que tiene autorización P.
 - Las liberaciones usan la plantilla «Liberación (AIDLC)» y requieren autorización P.
 - **Datos:** no usar datos reales de empleados en desarrollo ni compartir `.env` o credenciales con asistentes de IA.
 

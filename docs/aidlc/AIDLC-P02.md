@@ -15,7 +15,7 @@
 | Campo | Valor |
 | --- | --- |
 | Código | AIDLC-P02 |
-| Proyecto | SICA · Sistema de Inducción al Cargo · Repositorio: {{pendiente: URL del repositorio en GitHub}} |
+| Proyecto | SICA · Sistema de Inducción al Cargo · Repositorio: https://github.com/Petrocasinos/SistemInduccionalCargoSICA |
 | Modalidad | Nuevo |
 | Base metodológica | AIDLC-M01 v0.3 |
 | Prácticas v0.4 adoptadas | C-06 registro IA |
@@ -113,7 +113,7 @@ Propuso: {{pendiente: líder técnico, fecha}} · Confirmó: {{pendiente: dueño
 | Coordinación diaria | Actualización asíncrona en el tablero de GitHub |
 | Revisión del tablero e indicadores | Semanal · {{pendiente: día}} |
 | Demostración y retrospectiva | Al cierre de cada objetivo, con Bienestar · una mejora con responsable |
-| Repositorio y estrategia de ramas | GitHub · rama `main` protegida, ramas cortas por tarjeta (`feature/<id>-<slug>`), integración por pull request con revisión |
+| Repositorio y estrategia de ramas | GitHub · ramas de ambiente `dev`, `qa` y `prod` (creadas el 2026-12-16). *Propuesta de flujo:* ramas cortas por tarjeta (`feature/<id>-<slug>`) desde `dev`, integración a `dev` por pull request con revisión; promoción `dev` → `qa` → `prod` por pull request; a `prod` solo entra lo que tiene autorización P. {{pendiente: protección de ramas en GitHub}} |
 | Integración continua | GitHub Actions · instalación, `ruff` (estilo), `python manage.py check` y pruebas automatizadas en cada pull request |
 | Stack | Python / Django · PostgreSQL en desarrollo, CI y producción (decidido el 2026-12-15 por el equipo de desarrollo) |
 | Ambientes | Desarrollo: equipos del área · Pruebas: {{pendiente: definir dónde}} · Producción: VPS contratado {{pendiente: proveedor y ubicación}} |
