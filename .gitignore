@@ -21,3 +21,6 @@ media/
 .idea/
 Thumbs.db
 .DS_Store
+
+# Datos personales: nunca se suben al repositorio (plan AIDLC-P02, sección 9)
+docs/empleados.csv

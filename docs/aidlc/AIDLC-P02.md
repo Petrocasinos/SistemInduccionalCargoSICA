@@ -236,7 +236,7 @@ Registro por revisión IA: ver Anexo C (formato C-06). Si la IA no está disponi
 
 | ID | Tipo | Descripción | Impacto | Responsable | Fecha límite | Estado |
 | --- | --- | --- | --- | --- | --- | --- |
-| D-01 | Decisión | Confirmar el nivel de riesgo Medio del proyecto. | Define los controles de cada tarjeta. | Líder técnico propone · Bienestar confirma | {{pendiente}} | Abierta |
+| D-01 | Decisión | Confirmar el nivel de riesgo del proyecto. La propuesta inicial es Medio, pero el manual (§4) clasifica como Alto lo que afecta autorizaciones, y la tarjeta SICA-01 se propone en Alto: definir si el factor «Permisos» y el proyecto suben a Alto. | Define los controles de cada tarjeta. | Líder técnico propone · Bienestar confirma | {{pendiente}} | Abierta |
 | D-02 | Decisión | Concepto de Jurídica sobre el tratamiento de datos personales y el alojamiento en un VPS de un tercero. | Bloquea cargar datos reales en producción. | Jurídica | {{pendiente}} | Abierta |
 | D-03 | Dependencia | Datos del VPS contratado: proveedor, ubicación del servidor, respaldos, acceso y quién lo administra. | Define despliegue, recuperación y la consulta a Jurídica. | Líder de Sistemas | {{pendiente}} | Abierta |
 | D-04 | Dependencia | Autorización del administrador de Google Workspace para crear el cliente OAuth y enviar avisos por correo o Calendar. | Bloquea el inicio de sesión. | Área de Sistemas | {{pendiente}} | Abierta |
@@ -258,6 +258,7 @@ Registro por revisión IA: ver Anexo C (formato C-06). Si la IA no está disponi
   5. Como responsable de área, consulto mis sesiones programadas y registro si la inducción se dio.
   6. Como Bienestar, veo el estado de la inducción de cada ingreso (programada, en curso, completa) y las áreas pendientes.
   7. *(Siguiente incremento)* Los responsables reciben un aviso por correo o una invitación de Google Calendar al programarse una sesión.
+- **Tarjetas:** borradores de las historias 1 a 6 en [docs/aidlc/tarjetas/](tarjetas/README.md), pendientes de Ready.
 - **Fecha objetivo:** {{pendiente: AAAA-MM-DD, dos semanas desde el inicio del objetivo}}
 - **Criterio de éxito del plan:** al cierre, Bienestar demuestra con datos de prueba el recorrido completo de un ingreso: registro, agenda programada, asistencia registrada por cada área e inducción marcada como completa.
 
